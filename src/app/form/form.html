@@ -1,0 +1,7 @@
+<label for="name">Label:</label>
+<div class="d-flex">
+    <input type="text" [formControl]="name">
+    <button (click)="update()">Update</button>
+</div>
+
+<p>This is {{name.value}}</p>
